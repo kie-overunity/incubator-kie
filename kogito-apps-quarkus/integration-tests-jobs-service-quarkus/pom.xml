@@ -25,7 +25,7 @@
   <parent>
     <groupId>org.kie.kogito</groupId>
     <artifactId>kogito-apps-quarkus-bom</artifactId>
-    <version>999-SNAPSHOT</version>
+    <version>10.3.0-SNAPSHOT</version>
     <relativePath>../kogito-apps-quarkus-bom/pom.xml</relativePath>
   </parent>
   <artifactId>integration-tests-jobs-service-quarkus</artifactId>
@@ -47,7 +47,7 @@
 
   <dependencies>
     <!-- It seems this one is needed because, somehow, the tests requires the presence of the
-org.kie.kogito/jobs-service-postgresql:999-SNAPSHOT image, which is built as part of the jobs-service-quarkus, even if it's not used directly. -->
+org.kie.kogito/jobs-service-postgresql:10.3.0-SNAPSHOT image, which is built as part of the jobs-service-quarkus, even if it's not used directly. -->
     <!-- ensure jobs-service module was built, but not added in the classpath -->
     <dependency>
       <groupId>org.kie.kogito</groupId>
