@@ -22,7 +22,7 @@
     <parent>
         <groupId>org.kie.kogito</groupId>
         <artifactId>jbpm</artifactId>
-        <version>10.3.0</version>
+        <version>10.3.0-SNAPSHOT</version>
     </parent>
 
     <artifactId>jbpm-xsd-resources</artifactId>
